@@ -13,5 +13,5 @@ binding = "AI"
 
 [[d1_databases]]
 binding = "FILES1"
-database_name = "sadegi-file1"
-database_id = "260f890e-4276-4a25-8aa5-57afce53f836"
+database_name = "sadegi_file1"
+database_id = "900d89f7-dd59-4cad-a8af-c648df926e9f"
