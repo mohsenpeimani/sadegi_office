@@ -6,3 +6,12 @@ compatibility_date = "2026-06-01"
 binding = "DB"
 database_name = "sadegi_office"
 database_id = "e166dad0-0992-4334-b065-6ddcbd027de4"
+
+
+[ai]
+binding = "AI"
+
+[[d1_databases]]
+binding = "FILES1"
+database_name = "sadegi-file1"
+database_id = "260f890e-4276-4a25-8aa5-57afce53f836"
