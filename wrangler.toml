@@ -5,4 +5,4 @@ compatibility_date = "2026-06-01"
 [[d1_databases]]
 binding = "DB"
 database_name = "sadegi_office"
-database_id = "REPLACE_WITH_YOUR_DATABASE_ID"
+database_id = "e166dad0-0992-4334-b065-6ddcbd027de4"
