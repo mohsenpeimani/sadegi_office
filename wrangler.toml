@@ -1,4 +1,4 @@
-name = "sadegi_office"
+name = "sadegi-office"
 main = "worker.js"
 compatibility_date = "2026-06-01"
 
