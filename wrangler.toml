@@ -15,3 +15,5 @@ binding = "AI"
 binding = "FILES1"
 database_name = "sadegi_file1"
 database_id = "900d89f7-dd59-4cad-a8af-c648df926e9f"
+# wrangler.toml
+name = '1-office'
