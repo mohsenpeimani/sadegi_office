@@ -1,10 +1,10 @@
-name = "sadegi_office"
+name = "hamidreza-sadegi-office"
 main = "worker.js"
 compatibility_date = "2026-06-01"
 
 [[d1_databases]]
 binding = "DB"
-database_name = "sadegi_office"
+database_name = "hamidreza-sadegi-office"
 database_id = "e166dad0-0992-4334-b065-6ddcbd027de4"
 
 
